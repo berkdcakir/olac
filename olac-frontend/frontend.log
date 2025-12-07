@@ -1,0 +1,22 @@
+
+> olac-frontend@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.33
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 1232ms
+ ○ Compiling / ...
+ ✓ Compiled / in 2.5s (512 modules)
+ GET / 200 in 2814ms
+ ✓ Compiled in 158ms (257 modules)
+ ✓ Compiled /projects/new in 202ms (505 modules)
+ GET /projects/new 200 in 49ms
+ HEAD / 200 in 15ms
+ GET / 200 in 16ms
+ GET / 200 in 21ms
+ GET / 200 in 19ms
+ ✓ Compiled /projects in 99ms (507 modules)
+ ✓ Compiled /policy-packs in 98ms (510 modules)
+ ✓ Compiled /policy-packs/[id] in 132ms (519 modules)
